@@ -15,3 +15,10 @@ Section III-A 里说：
 + Input: 
   + leave, left (?) 
   + input, enter, type, insert, fill, change, write, set, put, add
+
+## Phase 1： Analyze bug reports
+
+> Slot filling is typically treated as a
+sequence classification problem in which contiguous
+sequences of words are assigned semantic class
+labels. 
