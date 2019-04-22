@@ -28,4 +28,5 @@ level NOUN NN dobj
 参考资料：
 
 + [spaCy doc - Linguistic features](https://spacy.io/usage/linguistic-features)
++ [NLP part-of-speech tags list](https://stackoverflow.com/questions/40288323/what-do-spacys-part-of-speech-and-dependency-tags-mean)
 + [NLP dependency labels list](https://github.com/clir/clearnlp-guidelines/blob/master/md/specifications/dependency_labels.md)
